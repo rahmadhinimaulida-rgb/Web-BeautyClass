@@ -1,0 +1,6 @@
+@extends('layouts.app')
+@section('title', 'Tentang kami')
+@section('content')
+<section class="about-hero"><div class="container about-grid"><div><p class="eyebrow">Tentang BeautyClass</p><h1>Belajar merawat diri, <em>tanpa terburu-buru.</em></h1><p class="detail-lead">Kami percaya setiap orang berhak belajar hal baru dan merasa nyaman dalam kulitnya sendiri. BeautyClass mempertemukan pembelajar dengan para ahli kecantikan dalam kelas online yang praktis dan ramah.</p><a class="button button-dark" href="{{ route('classes.index') }}">Temukan kelas <span>↗</span></a></div><img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1000&q=85" alt="Belajar kecantikan bersama instruktur"></div></section>
+<section class="section values-section"><div class="container"><p class="eyebrow">Cara kami belajar</p><h2>Ruang aman untuk berkembang</h2><div class="value-grid"><article><span>01</span><h3>Belajar dari ahli</h3><p>Instruktur berpengalaman berbagi teknik yang bisa langsung kamu praktikkan.</p></article><article><span>02</span><h3>Atur ritmemu</h3><p>Akses kelas dan materi secara online, agar proses belajar lebih fleksibel.</p></article><article><span>03</span><h3>Rayakan proses</h3><p>Mulai dari dasar, terus berkembang, dan kenali gaya yang paling terasa seperti dirimu.</p></article></div></div></section>
+@endsection
